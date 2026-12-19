@@ -51,11 +51,15 @@ npm run preview  # preview the production build
 
 ![Cart page](docs/screenshots/cart.png)
 
+### Empty Cart
+
+![Empty cart page](docs/screenshots/cart-empty.png)
+
 ### Mobile
 
-| Product Listing | Product Detail | Cart |
-| --- | --- | --- |
-| ![Mobile product listing](docs/screenshots/mobile-listing.png) | ![Mobile product detail](docs/screenshots/mobile-detail.png) | ![Mobile cart](docs/screenshots/mobile-cart.png) |
+| Product Listing | Product Detail | Cart | Empty Cart |
+| --- | --- | --- | --- |
+| ![Mobile product listing](docs/screenshots/mobile-listing.png) | ![Mobile product detail](docs/screenshots/mobile-detail.png) | ![Mobile cart](docs/screenshots/mobile-cart.png) | ![Mobile empty cart](docs/screenshots/mobile-cart-empty.png) |
 
 ## Project Structure
 
