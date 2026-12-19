@@ -74,3 +74,7 @@ src/
 ├── hooks/              # useAddToCart (adds to cart and shows a toast)
 └── lib/                # Formatting helpers (₱ prices, weights)
 ```
+
+## Live Demo
+
+**https://kape-kultura-shop.vercel.app/**

@@ -104,7 +104,7 @@ export function ProductListPage() {
         <h1 className="mt-2 max-w-xl font-heading text-3xl font-bold tracking-tight sm:text-5xl">
           Filipino specialty coffee, from farm to cup.
         </h1>
-        <p className="mt-4 max-w-lg text-primary-foreground/80">
+        <p className="mt-4 text-primary-foreground/80">
           From the highlands of Benguet to the slopes of Mt. Apo, discover beans grown by local
           farmers across Luzon, Visayas and Mindanao.
         </p>
